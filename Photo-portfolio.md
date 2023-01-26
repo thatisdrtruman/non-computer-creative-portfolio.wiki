@@ -1,3 +1,7 @@
+Here is an array of artworks I had done.
+![IMG_20230126_020537](https://user-images.githubusercontent.com/76672439/214741885-c2ec7878-db85-434b-9d9d-89102437fc33.jpg)
+![IMG_20230126_020529](https://user-images.githubusercontent.com/76672439/214741891-3e95dd0b-3cae-476c-8ca1-e71311cdeaea.jpg)
+
 ![IMG_20230126_000639](https://user-images.githubusercontent.com/76672439/214722720-20dcaa85-9fc4-43e9-8764-6fdd09a9147b.jpg)
 ![IMG_20230126_000517](https://user-images.githubusercontent.com/76672439/214722722-6491dccc-e4a7-4311-abfa-9bd411bfcfe2.jpg)
 ![IMG_20230126_000514](https://user-images.githubusercontent.com/76672439/214722723-adc07b68-ede9-4c47-8f36-ede8ea9d6081.jpg)
