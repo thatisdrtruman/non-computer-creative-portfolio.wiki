@@ -1,4 +1,6 @@
 
+![IMG_20230206_222056](https://user-images.githubusercontent.com/76672439/217100756-cd15ff4a-b0e3-4863-9bd5-fa395d67e48c.jpg)
+
 ![IMG_20230127_172623](https://user-images.githubusercontent.com/76672439/215153852-fe0de714-b2ef-4a70-ba11-bb136bfbafd0.jpg)
 
 ![IMG_20230126_012148](https://user-images.githubusercontent.com/76672439/214734296-dadd8a95-e29d-4b9d-aa2c-500af0052fb3.jpg)
